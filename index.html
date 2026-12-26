@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matematika Viktorinasi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section id="startScreen" class="card">
+      <div class="badge">MATEMATIKA</div>
+      <h1>Bilimingni sinab ko'r!</h1>
+      <p>Masalalarni tez va aniq yeching.</p>
+
+      <h2>Sinfni tanlang</h2>
+      <div class="grade-list">
+        <button class="grade active" data-grade="2" type="button">2-sinf</button>
+        <button class="grade" data-grade="3" type="button">3-sinf</button>
+        <button class="grade" data-grade="4" type="button">4-sinf</button>
+      </div>
+
+      <button id="startButton" class="primary" type="button">O'yinni boshlash</button>
+    </section>
+
+    <section id="gameScreen" class="card hidden">
+      <div class="game-header">
+        <div class="stat">⏱ <span id="time">60</span> s</div>
+        <div class="stat">⭐ <span id="score">0</span> ball</div>
+      </div>
+
+      <div class="progress"><div id="progress"></div></div>
+
+      <div id="question" class="question">12 + 8 = ?</div>
+
+      <div class="answer-box">
+        <input id="answer" type="number" inputmode="numeric" placeholder="Javob" aria-label="Javobingiz">
+        <button id="checkButton" type="button">Tekshirish</button>
+      </div>
+
+      <p id="message" class="message"></p>
+    </section>
+
+    <section id="resultScreen" class="card hidden">
+      <div class="trophy">🏆</div>
+      <h1>O'yin tugadi!</h1>
+      <p>Natijangiz</p>
+      <div class="final-score"><span id="finalScore">0</span> ball</div>
+      <p id="comment"></p>
+      <button id="againButton" class="primary" type="button">Yana o'ynash</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
